@@ -1,31 +1,31 @@
+
 # 👋 Hi, I'm Aniket Tayade
 
 <div align="center">
 
-<!-- ═══════════════ HEADER ═══════════════ -->
+<!-- GRADIENT HEADER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:06B6D4,100:EC4899&height=190&section=header&text=Aniket%20Tayade&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=GenAI%20Engineer%20%7C%20Applied%20AI%20%7C%20LLM%20Systems&descSize=17&descAlignY=60&animation=fadeIn" alt="Aniket Tayade - GenAI Engineer"/>
 
-<h1 align="center">Aniket Tayade</h1>
+### GenAI Engineer | Applied AI & LLM Applications | Python, RAG, Retrieval & Evaluation
 
-<h3 align="center">AI/ML Engineer | RAG, Retrieval & Evaluation | Python, FastAPI, FAISS</h3>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=700&color=8B5CF6&center=true&vCenter=true&width=850&height=45&lines=Building+Production-Ready+AI%2FML+Systems;Engineering+Reliable+RAG+%26+Retrieval+Pipelines;LLM+Inference+%7C+Benchmarking+%7C+Optimization;Python+%7C+FastAPI+%7C+FAISS+%7C+PyTorch;M.Sc.+Computer+Science+%2727+%7C+AI%2FML+Engineer" alt="Typing SVG"/>
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=700&color=8B5CF6&center=true&vCenter=true&width=850&height=45&lines=Building+Practical+GenAI+Applications;Engineering+Reliable+RAG+%26+Retrieval+Systems;LLM+Evaluation+%7C+Inference+%7C+Optimization;Python+%7C+FastAPI+%7C+FAISS+%7C+PyTorch;M.Sc.+Computer+Science+%2727" alt="Typing SVG"/>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/AI%2FML-Engineer-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/RAG-Retrieval-06B6D4?style=for-the-badge"/>
+<p>
+  <img src="https://img.shields.io/badge/GenAI-Engineer-7C3AED?style=for-the-badge&logo=google-gemini&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LLM-RAG%20%26%20Retrieval-06B6D4?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Python-FastAPI-2563EB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/M.Sc.-CS_2027-EC4899?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/M.Sc.-Computer%20Science%202027-EC4899?style=for-the-badge"/>
 </p>
 
-<p align="center">
+<p>
   <img src="https://komarev.com/ghpvc/?username=tayade-aniket&label=PROFILE+VIEWS&color=7C3AED&style=for-the-badge"/>
   <img src="https://img.shields.io/github/followers/tayade-aniket?label=FOLLOWERS&style=for-the-badge&color=06B6D4&logo=github"/>
   <img src="https://img.shields.io/github/stars/tayade-aniket?label=STARS&style=for-the-badge&color=EC4899&logo=github"/>
 </p>
 
-<p align="center">
+<p>
   <a href="https://aniket-tayade-nine.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=for-the-badge&logo=vercel&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/aniket-g-tayade/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://github.com/tayade-aniket"><img src="https://img.shields.io/badge/GitHub-Follow-24292F?style=for-the-badge&logo=github&logoColor=white"/></a>
@@ -40,63 +40,37 @@
 
 ## 👨‍💻 About Me
 
-```python
-class AniketTayade:
-    def __init__(self):
-        self.role = "AI/ML Engineer"
-        self.experience = "Junior Data Scientist Intern"
-        self.company = "NextHike IT Solutions"
-        self.education = "M.Sc. Computer Science"
-        self.cgpa = 9.07
-        self.graduation = 2027
-        self.location = "Pune, Maharashtra, India"
+I'm an aspiring **GenAI Engineer focused on building practical AI applications, LLM-powered systems, and reliable retrieval pipelines.**
 
-        self.specialization = [
-            "Retrieval-Augmented Generation (RAG)",
-            "Information Retrieval & Search Ranking",
-            "Machine Learning & Model Evaluation",
-            "LLM Inference & Optimization",
-            "LLM Personalization & Fine-Tuning"
-        ]
+My foundation is in Data Science and Machine Learning, with an interest in taking AI solutions beyond experimentation — from understanding data and building models to developing applications, evaluating outputs, and deploying usable systems.
 
-        self.tools = [
-            "Python", "FastAPI", "FAISS",
-            "PyTorch", "Scikit-learn", "Docker"
-        ]
+I enjoy working on problems involving:
 
-        self.open_to = [
-            "AI/ML Engineer Opportunities",
-            "Machine Learning Research",
-            "Open Source Collaboration"
-        ]
+- **Generative AI:** LLM applications, prompt workflows, and model integration.
+- **RAG & Retrieval:** Semantic search, hybrid retrieval, embeddings, and reranking.
+- **LLM Evaluation:** Retrieval quality, answer faithfulness, citation validation, and controlled abstention.
+- **Machine Learning:** Predictive modeling, feature engineering, and model evaluation.
+- **AI Engineering:** Python, FastAPI, APIs, Docker, and application development.
 
-    def philosophy(self):
-        return "Build intelligent systems. Measure performance. Deliver impact."
-```
-
-I'm an **AI/ML Engineer focused on building practical, measurable and reliable AI systems.**
-
-My experience combines Data Science, Machine Learning, retrieval engineering and backend deployment. I enjoy going beyond training models — understanding the data, designing experiments, evaluating performance and building systems that can actually be used.
-
-### 📈 A few highlights from my journey
+### 📈 Selected Highlights
 
 - 📉 Reduced sales forecasting MAPE from **18.4% to 12.1%** across 1.2M+ records.
-- 🚀 Deployed **2 ML models** using Docker and FastAPI.
-- 🔎 Improved search Recall@100 from **0.29 to 0.97** in my Airbnb ranking project.
-- ✈️ Achieved **149.55 kg MAE** for flight fuel prediction.
+- 🚀 Deployed **2 ML models** using FastAPI and Docker.
+- 🔎 Improved Airbnb search Recall@100 from **0.29 to 0.97** against a TF-IDF baseline.
+- ✈️ Developed a flight fuel prediction model with **46% lower MAE** than a physics-only baseline.
 - 🔬 Published research on privacy-preserving LLM personalization using Federated QLoRA.
-- 🎓 Pursuing M.Sc. Computer Science with a **9.07 CGPA**.
+- 🎓 Pursuing an M.Sc. in Computer Science with a **9.07/10 CGPA**.
 
-### 🔭 Areas of Interest
+### 🎯 Current Focus
 
-| Domain | Focus |
+| Area | What I'm Exploring |
 |:---|:---|
-| AI Engineering | LLM applications, production AI systems |
-| RAG & Retrieval | Semantic search, FAISS, hybrid retrieval |
-| Search & Ranking | Reranking, LambdaMART, relevance evaluation |
-| Machine Learning | PyTorch, XGBoost, LightGBM |
-| Model Evaluation | Recall@k, NDCG, GroupKFold, leakage audits |
-| Deployment | FastAPI, Docker, AWS, CI/CD |
+| Generative AI | LLM-powered applications and workflows |
+| RAG Engineering | Hybrid search, embeddings, reranking |
+| LLM Evaluation | Faithfulness, retrieval metrics, reliability |
+| Model Optimization | Quantization and inference benchmarking |
+| AI Application Development | Python, FastAPI, APIs |
+| Machine Learning | Predictive modeling and experimentation |
 
 ---
 
@@ -104,62 +78,55 @@ My experience combines Data Science, Machine Learning, retrieval engineering and
 
 | Role | Organization | Duration |
 |:---|:---|:---|
-| **Junior Data Scientist Intern** | NextHike IT Solutions | Feb 2025 – Feb 2026 |
-| **Independent ML Portfolio Work** | Self-directed | Jan 2024 – Jan 2025 |
-| **Python & Data Instructor** | Vision Computers Institute | Jan 2023 – Dec 2023 |
-| **Freelance Python & Spreadsheet Tutor** | Self-employed | Aug 2019 – Dec 2022 |
+| **Junior Data Scientist Intern** | NextHike IT Solutions | Jan 2025 – Jan 2026 |
+| **Python & Data Analytics Instructor** | Vision Computer Academy | Apr 2023 – Jan 2025 |
+| **Web Development Mentor** | Software Square Academy | Aug 2019 – Mar 2023 |
 
-### Selected Professional Impact
+### Selected Experience
 
-| Achievement | Result |
-|:---|---:|
-| Sales forecasting MAPE | 18.4% → 12.1% |
-| Records processed | 1.2M+ |
-| Production ML models | 2 |
-| Engineered features | 20+ |
-| Customers segmented | 210K+ |
-| Customer cohorts | 3 |
-| K-Means silhouette score | 0.62 |
-| Teaching hours | 300+ |
-| Students taught | 100+ |
+**Junior Data Scientist Intern — NextHike IT Solutions**
+- Worked on data preprocessing, exploratory analysis, feature engineering, and machine learning workflows.
+- Contributed to predictive modeling, model evaluation, and data-driven solutions.
+- Worked with Python, SQL, and model development workflows.
+
+**Python & Data Analytics Instructor — Vision Computer Academy**
+- Delivered practical training in Python, SQL, Pandas, and programming fundamentals.
+- Guided learners through hands-on exercises and technical problem-solving.
+
+**Web Development Mentor — Software Square Academy**
+- Mentored learners in web development fundamentals and practical application development.
+- Helped students understand programming concepts through project-based learning.
 
 ---
 
 ## 🛠️ Technical Skills
 
-<div align="center">
+### 🧠 Generative AI & LLM Engineering
 
-### 🐍 Programming & Data Engineering
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-06B6D4?style=for-the-badge&logo=postgresql&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-2563EB?style=for-the-badge&logo=numpy&logoColor=white)
-
-### 🤖 Machine Learning & Evaluation
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-2563EB?style=for-the-badge)
-![LightGBM](https://img.shields.io/badge/LightGBM-06B6D4?style=for-the-badge)
-![SHAP](https://img.shields.io/badge/SHAP-7C3AED?style=for-the-badge)
-![LambdaMART](https://img.shields.io/badge/LambdaMART-DB2777?style=for-the-badge)
-![NDCG](https://img.shields.io/badge/NDCG-06B6D4?style=for-the-badge)
-![Recall@K](https://img.shields.io/badge/Recall%40K-7C3AED?style=for-the-badge)
-
-### 🧠 LLMs, RAG & Information Retrieval
-
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![LangChain](https://img.shields.io/badge/LangChain-06B6D4?style=for-the-badge)
+![LLM](https://img.shields.io/badge/LLMs-7C3AED?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-06B6D4?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
 ![LangGraph](https://img.shields.io/badge/LangGraph-7C3AED?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-DB2777?style=for-the-badge)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![FAISS](https://img.shields.io/badge/FAISS-2563EB?style=for-the-badge)
 ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-06B6D4?style=for-the-badge)
 ![PEFT](https://img.shields.io/badge/PEFT-7C3AED?style=for-the-badge)
 ![QLoRA](https://img.shields.io/badge/QLoRA-DB2777?style=for-the-badge)
 
-### ⚙️ Backend, Deployment & Tools
+### 🐍 Programming & Data Science
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-06B6D4?style=for-the-badge&logo=postgresql&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-2563EB?style=for-the-badge&logo=numpy&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-2563EB?style=for-the-badge)
+![LightGBM](https://img.shields.io/badge/LightGBM-06B6D4?style=for-the-badge)
+![SHAP](https://img.shields.io/badge/SHAP-7C3AED?style=for-the-badge)
+
+### ⚙️ Backend & Deployment
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
@@ -168,40 +135,35 @@ My experience combines Data Science, Machine Learning, retrieval engineering and
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
-### 📊 Data Analytics
+### 📊 Retrieval & Model Evaluation
 
+![BM25](https://img.shields.io/badge/BM25-7C3AED?style=for-the-badge)
+![RRF](https://img.shields.io/badge/RRF-06B6D4?style=for-the-badge)
+![Cross Encoder](https://img.shields.io/badge/Cross--Encoder-DB2777?style=for-the-badge)
+![NDCG](https://img.shields.io/badge/NDCG-2563EB?style=for-the-badge)
+![Recall](https://img.shields.io/badge/Recall%40K-7C3AED?style=for-the-badge)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Statistics](https://img.shields.io/badge/Statistics-06B6D4?style=for-the-badge)
-![EDA](https://img.shields.io/badge/EDA-7C3AED?style=for-the-badge)
-![Data Visualization](https://img.shields.io/badge/Data_Visualization-DB2777?style=for-the-badge)
-
-</div>
 
 ---
 
 ## 🚀 Featured Projects
 
-<div align="center">
-
 ### 🧠 01. DocuMind AI
 **Evaluation-Driven Document Intelligence & Hybrid RAG Platform**
 
-[![Repository](https://img.shields.io/badge/VIEW_PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tayade-aniket/docu_mind_ai)
+[![View Project](https://img.shields.io/badge/VIEW_PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tayade-aniket/docu_mind_ai)
 
-</div>
-
-An end-to-end document intelligence platform focused on improving retrieval quality, answer faithfulness and reliability through measurable evaluation.
+An end-to-end document intelligence platform focused on retrieval quality, answer faithfulness, citation validation, and reliable responses.
 
 **Engineering Highlights**
-
 - Built a hybrid retrieval pipeline combining BM25 and dense retrieval.
 - Implemented Reciprocal Rank Fusion (RRF) and Cross-Encoder reranking.
-- Added citation validation, faithfulness checks and controlled abstention.
+- Added citation validation, faithfulness checks, and controlled abstention.
 - Developed a reproducible 120-question benchmark suite.
 - Integrated Prometheus and Grafana observability.
 - Designed streaming document Q&A using FastAPI and React.
 
-**Measured Benchmark Results**
+**Benchmark Results**
 
 | Metric | BM25 Baseline | Hybrid + Reranking |
 |:---|---:|---:|
@@ -210,72 +172,56 @@ An end-to-end document intelligence platform focused on improving retrieval qual
 | Correct refusal rate | 35% | **95%** |
 | Citation validity | — | **100%** |
 
-<sub>Results reported by the project's 120-question benchmark. CPU latency trade-offs are documented in the repository.</sub>
+<sub>Results reported by the project's 120-question benchmark. See the repository for methodology and latency trade-offs.</sub>
 
 **Tech Stack:** Python · FastAPI · React · TypeScript · BM25 · pgvector · RRF · Cross-Encoder · PostgreSQL · Prometheus · Grafana
 
 ---
 
-<div align="center">
-
 ### ⚡ 02. LLM Inference Benchmark
 **Efficient LLM Inference on Low-End Hardware**
 
-[![Repository](https://img.shields.io/badge/VIEW_PROJECT-06B6D4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tayade-aniket/llm-inference-benchmark)
+[![View Project](https://img.shields.io/badge/VIEW_PROJECT-06B6D4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tayade-aniket/llm-inference-benchmark)
 
-</div>
-
-An experimental benchmarking platform focused on understanding and comparing LLM inference performance on resource-constrained hardware, including systems with 4GB RAM.
+An experimental benchmarking platform exploring LLM inference performance on resource-constrained hardware, including systems with 4GB RAM.
 
 **Engineering Highlights**
-
 - Compared llama.cpp and Hugging Face Transformers inference.
 - Explored 4-bit model quantization.
 - Investigated CPU inference optimization and prompt caching.
-- Measured latency, token throughput and memory consumption.
-- Created an interactive Streamlit dashboard for benchmark visualization.
+- Measured latency, token throughput, and memory consumption.
+- Created a Streamlit dashboard for benchmark visualization.
 - Included automated benchmark scripts and unit tests.
 
 **Tech Stack:** Python · llama.cpp · Transformers · Streamlit · Quantization · CPU Optimization · Benchmarking
 
 ---
 
-<div align="center">
-
 ### 🤖 03. Niva AI
 **AI-Powered Application**
 
-[![Repository](https://img.shields.io/badge/VIEW_PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tayade-aniket/niva_ai)
+[![View Project](https://img.shields.io/badge/VIEW_PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tayade-aniket/niva_ai)
 
-</div>
+An AI-focused application exploring practical AI capabilities and application development.
 
-An AI-focused application in my portfolio.
-
-Explore the repository for its implementation, architecture, supported workflows and technology stack.
-
-**Tech Stack:** Refer to the project repository for the current implementation.
+Explore the repository for implementation details, architecture, supported workflows, and the current technology stack.
 
 ---
-
-<div align="center">
 
 ### 📡 04. Real-Time Bot
 **Real-Time Robot Teleoperation & Network Reliability Simulator**
 
-[![Repository](https://img.shields.io/badge/VIEW_PROJECT-EC4899?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tayade-aniket/real_time_bot)
+[![View Project](https://img.shields.io/badge/VIEW_PROJECT-EC4899?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tayade-aniket/real_time_bot)
 
-</div>
-
-A distributed virtual robotics platform designed to demonstrate real-time robot teleoperation and resilient control over unreliable network connections.
+A distributed virtual robotics platform demonstrating real-time robot teleoperation and resilient control over unreliable network connections.
 
 **Engineering Highlights**
-
 - Implemented a FastAPI backend with React and TypeScript frontend.
 - Used WebSockets for real-time command and telemetry streaming.
-- Simulated network latency, jitter and packet loss.
+- Simulated network latency, jitter, and packet loss.
 - Implemented differential-drive robot kinematics.
 - Added dead-man watchdogs and emergency-stop fail-safes.
-- Supported operator leases, mission recording and replay.
+- Supported operator leases, mission recording, and replay.
 
 **Tech Stack:** Python · FastAPI · React · TypeScript · WebSockets · SQLite · Docker
 
@@ -283,7 +229,7 @@ A distributed virtual robotics platform designed to demonstrate real-time robot 
 
 <div align="center">
 
-[![Explore All Projects](https://img.shields.io/badge/EXPLORE_ALL_MY_PROJECTS-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tayade-aniket?tab=repositories)
+[![Explore All Projects](https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tayade-aniket?tab=repositories)
 
 </div>
 
@@ -298,11 +244,11 @@ A distributed virtual robotics platform designed to demonstrate real-time robot 
 
 ### Research Interests
 
-- Federated Learning
-- Privacy-preserving AI
+- Federated Learning and privacy-preserving AI
 - Parameter-efficient LLM fine-tuning
 - Retrieval-Augmented Generation
-- Model reliability and evaluation
+- LLM reliability and evaluation
+- Efficient model inference
 
 ---
 
@@ -311,7 +257,7 @@ A distributed virtual robotics platform designed to demonstrate real-time robot 
 | Qualification | Institution | Score |
 |:---|:---|:---:|
 | **M.Sc. Computer Science** (2025–Expected 2027) | MIT Arts, Commerce and Science College, Pune | **9.07/10** |
-| **B.Voc. Software Development** (2016–2019) | G. N. Azad College | **7.60/10** |
+| **B.Voc. Software Development** (2016–2019) | Sant Gadge Baba Amravati University | **7.60/10** |
 | **Post Graduate Program in Data Science & AI** (2025) | Digicrome | — |
 
 ---
@@ -354,8 +300,14 @@ A distributed virtual robotics platform designed to demonstrate real-time robot 
 
 ## 🐍 Contribution Snake
 
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/tayade-aniket/tayade-aniket/output/github-snake.svg" alt="GitHub Contribution Snake"/>
+
+</div>
+
 <details>
-<summary><b>View contribution snake setup</b></summary>
+<summary><b>View contribution snake workflow setup</b></summary>
 
 Create `.github/workflows/snake.yml` in your profile repository:
 
@@ -387,12 +339,6 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 ```
 
-Display the generated contribution animation:
-
-```html
-<img src="https://raw.githubusercontent.com/tayade-aniket/tayade-aniket/output/github-snake.svg" alt="Contribution Snake"/>
-```
-
 </details>
 
 ---
@@ -401,12 +347,13 @@ Display the generated contribution animation:
 
 ```mermaid
 flowchart TD
-    A["📊 Data Understanding"] --> B["🧠 ML & Representation"]
-    B --> C["🔎 Retrieval & Ranking"]
-    C --> D["📏 Evaluation & Validation"]
-    D --> E["⚙️ API Engineering"]
-    E --> F["🐳 Deployment & Monitoring"]
-    F --> G["🚀 Production AI Systems"]
+    A["📊 Data Understanding"] --> B["🧠 Model & Representation"]
+    B --> C["🔎 Retrieval & Context Engineering"]
+    C --> D["🤖 LLM Application"]
+    D --> E["📏 Evaluation & Validation"]
+    E --> F["⚙️ API & Backend Engineering"]
+    F --> G["🐳 Deployment & Monitoring"]
+    G --> H["🚀 Reliable AI Applications"]
 
     style A fill:#312E81,color:#FFFFFF,stroke:#8B5CF6
     style B fill:#4338CA,color:#FFFFFF,stroke:#6366F1
@@ -414,23 +361,24 @@ flowchart TD
     style D fill:#7C3AED,color:#FFFFFF,stroke:#A78BFA
     style E fill:#BE185D,color:#FFFFFF,stroke:#EC4899
     style F fill:#1D4ED8,color:#FFFFFF,stroke:#60A5FA
-    style G fill:#6D28D9,color:#FFFFFF,stroke:#C4B5FD,stroke-width:3px
+    style G fill:#6D28D9,color:#FFFFFF,stroke:#C4B5FD
+    style H fill:#312E81,color:#FFFFFF,stroke:#06B6D4,stroke-width:3px
 ```
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm interested in connecting with engineers, researchers and teams working on:
+I'm interested in connecting with engineers, researchers, and teams working on:
 
-- 🤖 AI/ML Engineering and production AI applications.
-- 🔎 RAG, semantic search and retrieval systems.
-- 📏 Information retrieval, ranking and model evaluation.
-- 🧠 LLM inference, fine-tuning and optimization.
-- ⚙️ Scalable backend systems and ML deployment.
+- 🤖 Applied AI and Generative AI applications.
+- 🔎 RAG, semantic search, and retrieval systems.
+- 📏 Information retrieval, ranking, and LLM evaluation.
+- 🧠 LLM inference, fine-tuning, and optimization.
+- ⚙️ Backend engineering and AI application deployment.
 - 🌍 Open-source AI/ML collaboration.
 
-**Ask me about:** Python, FastAPI, FAISS, RAG, hybrid retrieval, search ranking, LLM inference and model evaluation.
+**Ask me about:** Python, FastAPI, RAG, FAISS, hybrid retrieval, search ranking, LLM inference, and model evaluation.
 
 <div align="center">
 
@@ -449,3 +397,5 @@ I'm interested in connecting with engineers, researchers and teams working on:
 **Thanks for visiting my profile. Let's build something meaningful with AI! 🚀**
 
 </div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:06B6D4,100:EC4899&height=100&section=footer" alt="Gradient footer"/>
